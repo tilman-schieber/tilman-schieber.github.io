@@ -1,5 +1,14 @@
 [
   {
+    "name": "ROBOGEDDON",
+    "kind": "Game",
+    "group": "Arcade games",
+    "description": "A fake mobile ad come true: one soldier holds a highway against every robot ever built. Auto-fire, gates, perks, risky routes, elite robots, airstrikes and four bosses, all modelled in code with Three.js.",
+    "live": "https://gh.tschieber.de/robogeddon/",
+    "code": "https://github.com/tilman-schieber/robogeddon",
+    "preview": "screenshots/robogeddon.png"
+  },
+  {
     "name": "KRATER",
     "kind": "Game",
     "group": "Arcade games",
