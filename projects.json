@@ -225,6 +225,15 @@
     "preview": "screenshots/fraczilla.png"
   },
   {
+    "name": "Muttenz 360",
+    "kind": "3D visualization",
+    "group": "Web apps",
+    "description": "Look around FHNW Campus Muttenz in four 360° views: hovering above the park, floating in the atrium, on the big stair and in a fifth-floor lab. Rendered in Blender Cycles from a scripted model; plain CSS 3D viewer, no libraries.",
+    "live": "https://gh.tschieber.de/muttenz360/",
+    "code": "https://github.com/tilman-schieber/muttenz360",
+    "preview": "screenshots/muttenz360.png"
+  },
+  {
     "name": "tlog",
     "kind": "CLI",
     "group": "Tools",
