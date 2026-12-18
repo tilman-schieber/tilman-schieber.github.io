@@ -99,6 +99,15 @@
     "preview": "screenshots/wald.png"
   },
   {
+    "name": "Gamebox",
+    "kind": "Game",
+    "group": "Puzzles, chess and cards",
+    "description": "Fourteen small browser games in one box: 2048, drop-and-merge planets, block popping, potion sorting, glowing link puzzles, a daily crowns puzzle, Sudoku, Sokoban, Klondike, Hearts and more. No ads, no accounts.",
+    "live": "https://gh.tschieber.de/gamebox/",
+    "code": "https://github.com/tilman-schieber/gamebox",
+    "preview": "screenshots/gamebox.png"
+  },
+  {
     "name": "Crosscountry",
     "kind": "Game",
     "group": "Puzzles, chess and cards",
