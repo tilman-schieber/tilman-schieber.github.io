@@ -153,6 +153,15 @@
     "preview": "screenshots/opener.png"
   },
   {
+    "name": "kube",
+    "kind": "Web app",
+    "group": "Puzzles, chess and cards",
+    "description": "Learn to solve your own 2×2×2 to 5×5×5 cube or Pyraminx: scan it with the camera or paint it, then follow a method step by step, from the yellow flower to CFOP, or watch the shortest way. In English and German.",
+    "live": "https://gh.tschieber.de/kube/",
+    "code": "https://github.com/tilman-schieber/kube",
+    "preview": "screenshots/kube.png"
+  },
+  {
     "name": "Stack",
     "kind": "Game",
     "group": "Puzzles, chess and cards",
